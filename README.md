@@ -24,4 +24,3 @@
 
 <p>&nbsp;<img align="center" src="https://github-readme-stats.vercel.app/api?username=iremteker&show_icons=true&locale=en" alt="iremteker" /></p>
 
-<p><img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=iremteker&" alt="iremteker" /></p>
