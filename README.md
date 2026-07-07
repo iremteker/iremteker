@@ -1,4 +1,4 @@
-<h1 align="center">Hi 👋, I'm İrem Teker</h1>
+<h1 align="center">Hi, I'm İrem Teker👋</h1>
 <h3 align="center">A University student interested in Artificial Intelligence and Data Science from Turkey</h3>
 
 
